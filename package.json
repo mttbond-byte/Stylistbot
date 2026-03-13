@@ -1,0 +1,19 @@
+{
+  "name": "stylistbot",
+  "version": "1.0.0",
+  "description": "ai stylist",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:42603/git/mttbond-byte/Stylistbot"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.74"
+  }
+}
